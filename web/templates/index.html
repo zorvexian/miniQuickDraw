@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Sketch Master</title>
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Sketch Master</h1>
+
+        <p>Draw the object shown below!</p>
+
+        <h2 id="target">Target: Cat</h2>
+
+        <canvas
+            id="canvas"
+            width="280"
+            height="280">
+        </canvas>
+
+        <div class="buttons">
+
+            <button id="clearBtn">
+                Clear
+            </button>
+
+            <button id="guessBtn">
+                Guess!
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <h3 id="prediction">
+                AI Prediction: -
+            </h3>
+
+            <h3 id="confidence">
+                Confidence: -
+            </h3>
+
+            <h3 id="message"></h3>
+
+        </div>
+
+        <h2 id="score">
+            Score: 0
+        </h2>
+
+    </div>
+
+    <script src="/static/js/game.js"></script>
+
+</body>
+
+</html>
